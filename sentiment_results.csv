@@ -1,0 +1,101 @@
+text,sentiment,positive,negative,neutral,mixed
+I love this product so much!,POSITIVE,0.9973,0.0013,0.0004,0.001
+The service was excellent and fast.,POSITIVE,0.5791,0.1258,0.1726,0.1226
+This experience made my day brighter.,POSITIVE,0.9732,0.0047,0.0085,0.0135
+The quality is amazing for the price.,POSITIVE,0.5303,0.1621,0.166,0.1417
+I am extremely satisfied with my purchase.,POSITIVE,0.9304,0.0127,0.0304,0.0264
+Everything worked perfectly as expected.,POSITIVE,0.9343,0.0066,0.0453,0.0137
+The staff was very friendly and helpful.,POSITIVE,0.6247,0.0412,0.2668,0.0673
+I would definitely recommend this to others.,POSITIVE,0.9519,0.0058,0.0331,0.0091
+This is one of the best choices I’ve ever made.,POSITIVE,0.6828,0.1106,0.0964,0.1102
+The performance exceeded my expectations.,NEGATIVE,0.1372,0.4981,0.2631,0.1016
+I feel very happy with the results.,POSITIVE,0.9872,0.0039,0.0032,0.0057
+This is absolutely wonderful!,POSITIVE,0.6072,0.1133,0.0984,0.1811
+The update made the app much better.,POSITIVE,0.7602,0.0073,0.1972,0.0353
+I’m really pleased with how it turned out.,POSITIVE,0.9724,0.0087,0.0081,0.0108
+The instructions were clear and easy to follow.,POSITIVE,0.8518,0.0042,0.1321,0.0119
+I appreciate the quick support response.,POSITIVE,0.8842,0.0362,0.0394,0.0402
+The new design looks beautiful.,POSITIVE,0.5625,0.137,0.157,0.1435
+I enjoyed using it very much.,POSITIVE,0.9852,0.0032,0.0023,0.0093
+This feature is incredibly useful.,POSITIVE,0.9025,0.0097,0.068,0.0198
+Everything went smoothly without any issues.,POSITIVE,0.8618,0.0122,0.1006,0.0255
+The team did an excellent job.,POSITIVE,0.5754,0.1261,0.1806,0.1179
+I feel hopeful about this project.,POSITIVE,0.9912,0.0025,0.0025,0.0038
+It’s simple but very effective.,POSITIVE,0.8798,0.0186,0.0787,0.0228
+The taste is great and refreshing.,POSITIVE,0.6552,0.1165,0.105,0.1232
+I am impressed by the high-quality materials.,POSITIVE,0.6241,0.1164,0.145,0.1145
+This is the worst experience I’ve ever had.,NEGATIVE,0.015,0.9565,0.0064,0.0221
+The product broke after one day.,NEUTRAL,0.0021,0.0081,0.9864,0.0035
+I’m extremely disappointed with the quality.,NEGATIVE,0.006,0.9774,0.0109,0.0057
+Customer service was rude and unhelpful.,NEGATIVE,0.0088,0.9361,0.0464,0.0087
+Nothing worked as described.,NEUTRAL,0.0128,0.17,0.8019,0.0152
+The app keeps crashing constantly.,NEUTRAL,0.0044,0.0285,0.9635,0.0036
+This was a complete waste of money.,NEGATIVE,0.0091,0.9446,0.0363,0.01
+I regret buying this.,NEGATIVE,0.0098,0.9712,0.0084,0.0107
+The instructions were confusing and unclear.,MIXED,0.0057,0.0071,0.0056,0.9817
+The delivery was extremely slow.,NEGATIVE,0.0108,0.5977,0.3718,0.0196
+The item arrived damaged.,NEGATIVE,0.0083,0.5748,0.4054,0.0116
+I’m frustrated with all the issues.,NEGATIVE,0.0122,0.9443,0.0269,0.0166
+It didn’t meet my expectations at all.,NEGATIVE,0.0122,0.9539,0.0226,0.0113
+The update made everything worse.,NEGATIVE,0.0085,0.9582,0.0258,0.0075
+The material feels cheap and fragile.,NEGATIVE,0.0188,0.7222,0.2379,0.021
+The food tasted horrible.,NEGATIVE,0.0164,0.9549,0.0161,0.0127
+I feel angry about this experience.,NEGATIVE,0.0042,0.976,0.0136,0.0062
+The sound quality is terrible.,NEGATIVE,0.0166,0.9564,0.0115,0.0155
+I won’t be using this again.,NEGATIVE,0.0144,0.8823,0.0953,0.0079
+I feel cheated by this purchase.,NEGATIVE,0.0099,0.9483,0.0284,0.0133
+The service was painfully slow.,NEGATIVE,0.0081,0.8762,0.0997,0.0161
+It caused more problems than it solved.,NEGATIVE,0.0374,0.8043,0.111,0.0473
+I could not get it to work properly.,NEGATIVE,0.0072,0.9463,0.0339,0.0127
+It made me feel upset and stressed.,NEGATIVE,0.0235,0.9376,0.0152,0.0237
+The performance was awful.,NEGATIVE,0.007,0.9838,0.0044,0.0048
+The product arrived on time.,NEUTRAL,0.1046,0.004,0.8806,0.0108
+It looks exactly like the picture.,POSITIVE,0.8717,0.0044,0.1028,0.0212
+The instructions include five steps.,NEUTRAL,0.0013,0.001,0.9968,0.0009
+The update was released yesterday.,NEUTRAL,0.0025,0.0008,0.9949,0.0018
+I used the app for two hours today.,NEUTRAL,0.0116,0.0018,0.9816,0.005
+The meeting starts at 3 PM.,NEUTRAL,0.0032,0.0009,0.9945,0.0015
+The device weighs around one kilogram.,NEUTRAL,0.0024,0.0027,0.993,0.0019
+The weather is cloudy today.,NEUTRAL,0.0216,0.0328,0.8818,0.0639
+The package contains four items.,NEUTRAL,0.001,0.0008,0.9975,0.0006
+The color is slightly darker than expected.,NEUTRAL,0.0301,0.0505,0.4947,0.4247
+I received an email from support.,NEUTRAL,0.0025,0.001,0.9956,0.0009
+The website loads in about three seconds.,NEUTRAL,0.0093,0.0024,0.9827,0.0057
+It’s available in several sizes.,NEUTRAL,0.1277,0.0027,0.8606,0.009
+The battery lasted for seven hours.,NEUTRAL,0.0033,0.0021,0.9926,0.002
+The screen resolution is 1080p.,NEUTRAL,0.0022,0.0008,0.9961,0.0009
+The restaurant opens at 10 AM.,NEUTRAL,0.0082,0.0012,0.9881,0.0025
+This book has 350 pages.,NEUTRAL,0.0011,0.001,0.9971,0.0008
+The data was updated last week.,NEUTRAL,0.0024,0.0015,0.9929,0.0032
+The price increased by five dollars.,NEUTRAL,0.0047,0.001,0.993,0.0014
+The chair is made of wood.,NEUTRAL,0.0039,0.0015,0.9931,0.0015
+The movie is two hours long.,NEUTRAL,0.0021,0.0028,0.9929,0.0021
+The document contains useful information.,POSITIVE,0.8147,0.0086,0.1505,0.0262
+The system is currently under maintenance.,NEUTRAL,0.0026,0.004,0.991,0.0023
+The result depends on the input value.,NEUTRAL,0.0033,0.0011,0.9941,0.0015
+The road was busy this morning.,NEUTRAL,0.0158,0.009,0.9684,0.0068
+"The product quality is good, but the delivery was delayed.",MIXED,0.0499,0.8826,0.0438,0.0237
+"I like the design, but it’s too expensive.",POSITIVE,0.9661,0.0225,0.0041,0.0072
+"The movie was fun, though the ending was disappointing.",MIXED,0.0241,0.9531,0.0073,0.0155
+"The food tasted great, but the service was slow.",MIXED,0.0761,0.8297,0.0511,0.043
+"The app has useful features, but it crashes often.",MIXED,0.0769,0.7709,0.1203,0.0319
+"The staff was friendly, but they forgot my order.",MIXED,0.0277,0.2177,0.7023,0.0524
+"I enjoyed the event, but the venue was crowded.",POSITIVE,0.9838,0.0044,0.0025,0.0092
+"The laptop is powerful, yet the battery life is poor.",NEGATIVE,0.0177,0.8385,0.1297,0.014
+"The packaging looked nice, but the item inside was damaged.",MIXED,0.0539,0.8387,0.0761,0.0313
+"The camera takes clear photos, but the autofocus is slow.",NEUTRAL,0.0279,0.0107,0.9507,0.0107
+"The music was relaxing, though the volume was too low.",POSITIVE,0.9425,0.0101,0.0271,0.0203
+"The class was informative, but it was a bit too long.",POSITIVE,0.7812,0.0223,0.1343,0.0622
+"The meal was delicious, but overpriced.",MIXED,0.3523,0.5033,0.0705,0.0739
+"The product works well, but feels cheaply made.",MIXED,0.498,0.2757,0.1656,0.0607
+"I love the features, but the UI is confusing.",MIXED,0.2973,0.0162,0.0031,0.6834
+"The support team responded quickly, although the solution didn’t help.",MIXED,0.3298,0.319,0.2647,0.0865
+"The hotel room was clean, but very noisy at night.",POSITIVE,0.7726,0.0781,0.1209,0.0284
+"The phone is fast, but heats up easily.",NEUTRAL,0.2831,0.0055,0.6995,0.012
+"The movie had good characters, but bad dialogue.",MIXED,0.0458,0.895,0.0345,0.0248
+"The design is beautiful, but not practical.",MIXED,0.4202,0.3212,0.1394,0.1192
+"The keyboard feels nice, but some keys stick.",NEUTRAL,0.2831,0.0536,0.6057,0.0577
+"The speaker is loud, but the bass is weak.",NEUTRAL,0.0166,0.1141,0.8572,0.012
+"The watch looks premium, but scratches easily.",POSITIVE,0.5118,0.0384,0.4183,0.0315
+"The installation was simple, but it took too long.",NEUTRAL,0.1036,0.0826,0.713,0.1008
+"The app layout is nice, but navigation is difficult.",MIXED,0.292,0.3792,0.276,0.0528
